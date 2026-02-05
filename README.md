@@ -1,16 +1,31 @@
-# React + Vite
+This project is a Money Manager Web Application designed to help users easily track and manage their personal and business finances in one place. The application allows users to record income and expenses, monitor spending patterns, and view financial summaries through an interactive dashboard.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The main goal of this project is to simplify financial management by providing clear insights into income, expenses, account transfers, and category-wise spending. Many people struggle to keep track of daily expenses and financial planning, so this application helps solve that problem by offering organized tracking, filtering, and reporting features.
 
-Currently, two official plugins are available:
+🚀 Key Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Add and manage income and expense transactions with date, time, category, and description.
 
-## React Compiler
+Dashboard showing weekly, monthly, and yearly financial summaries.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Filter transactions by category, division (Personal/Office), or date range.
 
-## Expanding the ESLint configuration
+Transaction editing allowed only within 12 hours for better data integrity.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Category-wise spending summary for financial analysis.
+
+Support for multiple accounts and money transfer between accounts.
+
+Responsive UI built using React.js and Tailwind CSS.
+
+🎯 Problem It Solves
+
+This application helps users:
+
+Maintain financial discipline.
+
+Track spending habits effectively.
+
+Analyze income vs expenses easily.
+
+Avoid manual bookkeeping errors.
